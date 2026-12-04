@@ -1,3 +1,20 @@
-baseURL = 'https://example.org/'
-locale = 'en-US'
-title = 'Hugo GitHub Issue #15694'
+disableKinds = ['home','rss','section','sitemap','taxonomy','term']
+
+defaultContentRoleInSubdir = true
+defaultContentVersion = 'v2'
+defaultContentVersionInSubdir = true
+
+[roles.guest]
+weight = 1
+[roles.member]
+weight = 2
+
+[versions.v1]
+[versions.v2]
+
+[[module.mounts]]
+source = 'content'
+target = 'content'
+[module.mounts.sites.matrix]
+roles = '**'
+versions = '**'
