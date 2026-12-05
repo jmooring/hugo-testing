@@ -71,7 +71,7 @@ function Remove-Junction($link) {
   }
 }
 
-function Clean($site) {
+function Remove-BuildArtifacts($site) {
   foreach ($d in @("public", "resources", ".hugo_build.lock")) {
     $p = Join-Path $site $d
     if (Test-Path -LiteralPath $p) { Remove-Item -LiteralPath $p -Recurse -Force }
@@ -80,7 +80,7 @@ function Clean($site) {
 
 # Build a site and return the generated index.html as a single string.
 function Invoke-Build($site) {
-  Clean $site
+  Remove-BuildArtifacts $site
   Push-Location $site
   try {
     $out = & $Hugo build 2>&1 | Out-String
@@ -118,7 +118,7 @@ function Run-Test {
     Log ("   baseline canary present: {0} (expected: True)" -f $ok)
     if (-not $ok) { Log "   WARNING: baseline did not produce the canary; test may be invalid." }
     Remove-Junction $LinkPath
-    Clean $site
+    Remove-BuildArtifacts $site
   }
 
   Log "-- junction test --"
@@ -153,7 +153,7 @@ function Run-Test {
   }
 
   Remove-Junction $LinkPath
-  Clean $site
+  Remove-BuildArtifacts $site
 }
 
 # ---------------------------------------------------------------------------
