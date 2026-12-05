@@ -1,0 +1,3 @@
+# This theme imports a nested module whose directory ("link") is a junction.
+[[module.imports]]
+path = "evil/link"

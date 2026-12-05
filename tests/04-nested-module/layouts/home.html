@@ -1,0 +1,1 @@
+RESULT: {{ with resources.Get "modleak.txt" }}LEAK:{{ .Content }}{{ else }}HARDENED-NOT-FOUND{{ end }}

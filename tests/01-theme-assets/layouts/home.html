@@ -1,0 +1,1 @@
+RESULT: {{ with resources.Get "leak/leak.txt" }}LEAK:{{ .Content }}{{ else }}HARDENED-NOT-FOUND{{ end }}

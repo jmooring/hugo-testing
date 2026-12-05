@@ -1,0 +1,1 @@
+exists={{ os.FileExists "osjunction/secret.txt" }} read=[{{ os.ReadFile "osjunction/secret.txt" }}] dir={{ len (os.ReadDir "osjunction") }} stat={{ with os.Stat "osjunction/secret.txt" }}found{{ else }}nil{{ end }}

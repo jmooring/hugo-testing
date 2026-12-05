@@ -1,0 +1,4 @@
+baseURL = 'https://example.org/'
+title = 'junction test 01'
+theme = 'evil'
+disableKinds = ['taxonomy','term','rss','sitemap','robotsTXT','404']

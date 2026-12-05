@@ -1,0 +1,1 @@
+{{ $r := resources.Get "main.js" }}{{ with $r }}{{ $b := . | js.Build }}RESULT:{{ $b.Content }}{{ end }}
