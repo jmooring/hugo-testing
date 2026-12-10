@@ -5,3 +5,8 @@ draft = false
 details = 'https://discourse.gohugo.io/t/58309'
 description = "Expose raw Markdown attributes on code block render hook context"
 +++
+
+
+```go {linenos=inline id=foo style=friendly}
+xxx
+```

@@ -1,0 +1,3 @@
+{{ .Options | warnf "Options: %v" }}
+{{ .Attributes | warnf "Attributes: %v" }}
+{{ merge .Options .Attributes | warnf "Combined: %v" }}
