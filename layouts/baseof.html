@@ -4,11 +4,14 @@
 		<meta charset="utf-8">
 		<meta name="viewport" content="width=device-width, minimum-scale=1.0, initial-scale=1.0">
 		<title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ printf "%s | %s" .Title site.Title }}{{ end }}</title>
+		{{ partialCached "css.html" . }}
+		{{ partial "js.html" . }}
 	</head>
 	<body>
 		<header>
 			<div class="site-title"><a href="{{ site.Home.RelPermalink }}">{{ site.Title }}</a></div>
-			<hr>
+			{{ partial "menu.html" . }}
+			{{ partialCached "search.html" . }}
 		</header>
 		<main>
 			{{ block "main" . }}{{ end }}

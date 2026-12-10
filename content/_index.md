@@ -5,3 +5,5 @@ draft = false
 details = 'https://discourse.gohugo.io/t/58308'
 description = "Problem using native search"
 +++
+
+Search for "Colorado"...

@@ -1,0 +1,10 @@
+{{ with site.SearchClient }}
+	{{ $client := . }}
+	{{ if not hugo.IsDevelopment }}
+		{{ $client = $client | minify | fingerprint }}
+	{{ end }}
+	<div class="search">
+		<input type="search" data-search-client="{{ $client.RelPermalink }}" placeholder="Search" aria-label="Search" aria-controls="search-results" autocomplete="off">
+		<div id="search-results" class="search-results" aria-live="polite"></div>
+	</div>
+{{ end }}

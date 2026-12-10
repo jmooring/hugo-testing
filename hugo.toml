@@ -1,3 +1,29 @@
 baseURL = 'https://example.org/'
-locale = 'en-US'
-title = 'Hugo Forum Topic #58308'
+locale  = 'en-US'
+title   = 'Hugo Forum Topic #58308'
+
+[[menus.main]]
+  name    = 'Home'
+  pageRef = '/'
+  weight  = 10
+
+[[menus.main]]
+  name    = 'Books'
+  pageRef = '/books'
+  weight  = 20
+
+[[menus.main]]
+  name    = 'Films'
+  pageRef = '/films'
+  weight  = 30
+
+[[menus.main]]
+  name    = 'Tags'
+  pageRef = '/tags'
+  weight  = 40
+
+[search]
+  enable    = true
+  fragments = true
+  [[search.includes]]
+    kind = 'page'
