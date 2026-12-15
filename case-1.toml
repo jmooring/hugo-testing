@@ -1,0 +1,12 @@
+disableKinds = ['rss','sitemap','taxonomy','term','section']
+
+[languages.en]
+baseURL = 'https://en.example.org/'
+weight = 1
+[languages.de]
+baseURL = 'https://de.example.org/'
+weight = 2
+[languages.fr]
+baseURL = 'https://fr.example.org/'
+weight = 3
+disabled = true

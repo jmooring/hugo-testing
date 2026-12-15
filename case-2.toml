@@ -1,0 +1,11 @@
+baseURL = 'https://example.org/'
+disableKinds = ['rss','sitemap','taxonomy','term','section']
+
+[languages.en]
+weight = 1
+[languages.de]
+weight = 2
+[languages.fr]
+baseURL = 'https://fr.example.org/'
+weight = 3
+disabled = true
