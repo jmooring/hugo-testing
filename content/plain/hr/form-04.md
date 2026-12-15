@@ -1,0 +1,12 @@
+---
+title: form 04
+weight: 4
+params:
+  form: '{class=foo,id=bar}'
+---
+
+Rule 4:
+
+---
+{class=foo,id=bar}
+

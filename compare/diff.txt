@@ -1,0 +1,1593 @@
+### plain/blockquote/form-04  {class=foo,id=bar}
+--- v1
+<h1>form 04</h1>
+<blockquote class="foo" id="bar"><p>Blockquote 4.</p>
+</blockquote>
+--- v2
+<h1>form 04</h1>
+<blockquote class="foo,id=bar"><p>Blockquote 4.</p>
+</blockquote>
+
+### plain/blockquote/form-07  {class="foo",id="bar"}
+--- v1
+<h1>form 07</h1>
+<blockquote class="foo" id="bar"><p>Blockquote 7.</p>
+</blockquote>
+--- v2
+<h1>form 07</h1>
+<blockquote class="foo"><p>Blockquote 7.</p>
+</blockquote>
+
+### plain/blockquote/form-08  {class='foo bar'}
+--- v1
+<h1>form 08</h1>
+<blockquote>
+<p>Blockquote 8.
+{class=&lsquo;foo bar&rsquo;}</p>
+</blockquote>
+--- v2
+<h1>form 08</h1>
+<blockquote class="foo bar"><p>Blockquote 8.</p>
+</blockquote>
+
+### plain/blockquote/form-09  {title="say \"hi\""}
+--- v1
+<h1>form 09</h1>
+<blockquote title="say &quot;hi&quot;"><p>Blockquote 9.</p>
+</blockquote>
+--- v2
+<h1>form 09</h1>
+<blockquote>
+<p>Blockquote 9.
+{title=“say &quot;hi&quot;”}</p>
+</blockquote>
+
+### plain/blockquote/form-10  {data-x=true data-n=3}
+--- v1
+<h1>form 10</h1>
+<blockquote data-x="" data-n=""><p>Blockquote 10.</p>
+</blockquote>
+--- v2
+<h1>form 10</h1>
+<blockquote data-x="true" data-n="3"><p>Blockquote 10.</p>
+</blockquote>
+
+### plain/blockquote/form-11  {data-x=[1,2]}
+--- v1
+<h1>form 11</h1>
+<blockquote data-x=""><p>Blockquote 11.</p>
+</blockquote>
+--- v2
+<h1>form 11</h1>
+<blockquote data-x="[1,2]"><p>Blockquote 11.</p>
+</blockquote>
+
+### plain/blockquote/form-13  {width=50%}
+--- v1
+<h1>form 13</h1>
+<blockquote>
+<p>Blockquote 13.
+{width=50%}</p>
+</blockquote>
+--- v2
+<h1>form 13</h1>
+<blockquote><p>Blockquote 13.</p>
+</blockquote>
+
+### plain/blockquote/form-14  {data-url=https://example.org/a?b=c&d=e}
+--- v1
+<h1>form 14</h1>
+<blockquote>
+<p>Blockquote 14.
+{data-url=https://example.org/a?b=c&amp;d=e}</p>
+</blockquote>
+--- v2
+<h1>form 14</h1>
+<blockquote data-url="https://example.org/a?b=c&amp;d=e"><p>Blockquote 14.</p>
+</blockquote>
+
+### plain/heading/form-04  {class=foo,id=bar}
+--- v1
+<h1>form 04</h1>
+<h2 class="foo" id="bar">Heading 4</h2>
+--- v2
+<h1>form 04</h1>
+<h2 class="foo,id=bar" id="heading-4">Heading 4</h2>
+
+### plain/heading/form-05  {.a foo=bar,baz=qux}
+--- v1
+<h1>form 05</h1>
+<h2 class="a" foo="bar" baz="qux" id="heading-5">Heading 5</h2>
+--- v2
+<h1>form 05</h1>
+<h2 class="a" foo="bar,baz=qux" id="heading-5">Heading 5</h2>
+
+### plain/heading/form-06  {class="foo", id="bar"}
+--- v1
+<h1>form 06</h1>
+<h2 class="foo" id="bar">Heading 6</h2>
+--- v2
+<h1>form 06</h1>
+<h2 class="foo" ,="," id="bar">Heading 6</h2>
+
+### plain/heading/form-07  {class="foo",id="bar"}
+--- v1
+<h1>form 07</h1>
+<h2 class="foo" id="bar">Heading 7</h2>
+--- v2
+<h1>form 07</h1>
+<h2 class="foo" ,id="bar" id="heading-7">Heading 7</h2>
+
+### plain/heading/form-08  {class='foo bar'}
+--- v1
+<h1>form 08</h1>
+<h2 id="heading-8-classfoo-bar">Heading 8 {class=&lsquo;foo bar&rsquo;}</h2>
+--- v2
+<h1>form 08</h1>
+<h2 class="foo bar" id="heading-8">Heading 8</h2>
+
+### plain/heading/form-09  {title="say \"hi\""}
+--- v1
+<h1>form 09</h1>
+<h2 title="say &quot;hi&quot;" id="heading-9">Heading 9</h2>
+--- v2
+<h1>form 09</h1>
+<h2 id="heading-9-titlesay-hi">Heading 9 {title=“say &quot;hi&quot;”}</h2>
+
+### plain/heading/form-11  {data-x=[1,2]}
+--- v1
+<h1>form 11</h1>
+<h2 data-x="" id="heading-11">Heading 11</h2>
+--- v2
+<h1>form 11</h1>
+<h2 data-x="[1,2]" id="heading-11">Heading 11</h2>
+
+### plain/heading/form-13  {width=50%}
+--- v1
+<h1>form 13</h1>
+<h2 id="heading-13-width50">Heading 13 {width=50%}</h2>
+--- v2
+<h1>form 13</h1>
+<h2 width="50%" id="heading-13">Heading 13</h2>
+
+### plain/heading/form-14  {data-url=https://example.org/a?b=c&d=e}
+--- v1
+<h1>form 14</h1>
+<h2 id="heading-14-data-urlhttpsexampleorgabcde">Heading 14 {data-url=https://example.org/a?b=c&amp;d=e}</h2>
+--- v2
+<h1>form 14</h1>
+<h2 data-url="https://example.org/a?b=c&amp;d=e" id="heading-14">Heading 14</h2>
+
+### plain/hr/form-04  {class=foo,id=bar}
+--- v1
+<h1>form 04</h1>
+<p>Rule 4:</p>
+<hr class="foo" id="bar">
+--- v2
+<h1>form 04</h1>
+<p>Rule 4:</p>
+<hr class="foo,id=bar">
+
+### plain/hr/form-07  {class="foo",id="bar"}
+--- v1
+<h1>form 07</h1>
+<p>Rule 7:</p>
+<hr class="foo" id="bar">
+--- v2
+<h1>form 07</h1>
+<p>Rule 7:</p>
+<hr class="foo">
+
+### plain/hr/form-08  {class='foo bar'}
+--- v1
+<h1>form 08</h1>
+<p>Rule 8:</p>
+<hr>
+<p>{class=&lsquo;foo bar&rsquo;}</p>
+--- v2
+<h1>form 08</h1>
+<p>Rule 8:</p>
+<hr class="foo bar">
+
+### plain/hr/form-09  {title="say \"hi\""}
+--- v1
+<h1>form 09</h1>
+<p>Rule 9:</p>
+<hr title="say &quot;hi&quot;">
+--- v2
+<h1>form 09</h1>
+<p>Rule 9:</p>
+<hr>
+<p>{title=“say &quot;hi&quot;”}</p>
+
+### plain/hr/form-10  {data-x=true data-n=3}
+--- v1
+<h1>form 10</h1>
+<p>Rule 10:</p>
+<hr data-x="" data-n="">
+--- v2
+<h1>form 10</h1>
+<p>Rule 10:</p>
+<hr data-x="true" data-n="3">
+
+### plain/hr/form-11  {data-x=[1,2]}
+--- v1
+<h1>form 11</h1>
+<p>Rule 11:</p>
+<hr data-x="">
+--- v2
+<h1>form 11</h1>
+<p>Rule 11:</p>
+<hr data-x="[1,2]">
+
+### plain/hr/form-13  {width=50%}
+--- v1
+<h1>form 13</h1>
+<p>Rule 13:</p>
+<hr>
+<p>{width=50%}</p>
+--- v2
+<h1>form 13</h1>
+<p>Rule 13:</p>
+<hr width="50%">
+
+### plain/hr/form-14  {data-url=https://example.org/a?b=c&d=e}
+--- v1
+<h1>form 14</h1>
+<p>Rule 14:</p>
+<hr>
+<p>{data-url=https://example.org/a?b=c&amp;d=e}</p>
+--- v2
+<h1>form 14</h1>
+<p>Rule 14:</p>
+<hr data-url="https://example.org/a?b=c&amp;d=e">
+
+### plain/image/form-04  {class=foo,id=bar}
+--- v1
+<h1>form 04</h1>
+<img src="a.jpg" alt="Image 4" class="foo" id="bar">
+--- v2
+<h1>form 04</h1>
+<img src="a.jpg" alt="Image 4" class="foo,id=bar">
+
+### plain/image/form-05  {.a foo=bar,baz=qux}
+--- v1
+<h1>form 05</h1>
+<img src="a.jpg" alt="Image 5" baz="qux" class="a" foo="bar">
+--- v2
+<h1>form 05</h1>
+<img src="a.jpg" alt="Image 5" class="a" foo="bar,baz=qux">
+
+### plain/image/form-06  {class="foo", id="bar"}
+--- v1
+<h1>form 06</h1>
+<img src="a.jpg" alt="Image 6" class="foo" id="bar">
+--- v2
+<h1>form 06</h1>
+<img src="a.jpg" alt="Image 6" ,="," class="foo" id="bar">
+
+### plain/image/form-07  {class="foo",id="bar"}
+--- v1
+<h1>form 07</h1>
+<img src="a.jpg" alt="Image 7" class="foo" id="bar">
+--- v2
+<h1>form 07</h1>
+<img src="a.jpg" alt="Image 7" ,id="bar" class="foo">
+
+### plain/image/form-08  {class='foo bar'}
+--- v1
+<h1>form 08</h1>
+<p><img src="a.jpg" alt="Image 8">
+{class=&lsquo;foo bar&rsquo;}</p>
+--- v2
+<h1>form 08</h1>
+<img src="a.jpg" alt="Image 8" class="foo bar">
+
+### plain/image/form-09  {title="say \"hi\""}
+--- v1
+<h1>form 09</h1>
+<img src="a.jpg" alt="Image 9" title="say &#34;hi&#34;">
+--- v2
+<h1>form 09</h1>
+<p><img src="a.jpg" alt="Image 9">
+{title=“say &quot;hi&quot;”}</p>
+
+### plain/image/form-11  {data-x=[1,2]}
+--- v1
+ERROR: unable to cast [][2]int{[2]int{0, 0}, [2]int{1, 1}} of type [][2]int to string
+--- v2
+<h1>form 11</h1>
+<img src="a.jpg" alt="Image 11" data-x="[1,2]">
+
+### plain/image/form-13  {width=50%}
+--- v1
+<h1>form 13</h1>
+<p><img src="a.jpg" alt="Image 13">
+{width=50%}</p>
+--- v2
+<h1>form 13</h1>
+<img src="a.jpg" alt="Image 13" width="50%">
+
+### plain/image/form-14  {data-url=https://example.org/a?b=c&d=e}
+--- v1
+<h1>form 14</h1>
+<p><img src="a.jpg" alt="Image 14">
+{data-url=https://example.org/a?b=c&amp;d=e}</p>
+--- v2
+<h1>form 14</h1>
+<img src="a.jpg" alt="Image 14" data-url="https://example.org/a?b=c&amp;d=e">
+
+### plain/list/form-04  {class=foo,id=bar}
+--- v1
+<h1>form 04</h1>
+<ul class="foo" id="bar">
+<li>List 4 item</li>
+<li>item</li>
+</ul>
+--- v2
+<h1>form 04</h1>
+<ul class="foo,id=bar">
+<li>List 4 item</li>
+<li>item</li>
+</ul>
+
+### plain/list/form-07  {class="foo",id="bar"}
+--- v1
+<h1>form 07</h1>
+<ul class="foo" id="bar">
+<li>List 7 item</li>
+<li>item</li>
+</ul>
+--- v2
+<h1>form 07</h1>
+<ul class="foo">
+<li>List 7 item</li>
+<li>item</li>
+</ul>
+
+### plain/list/form-08  {class='foo bar'}
+--- v1
+<h1>form 08</h1>
+<ul>
+<li>List 8 item</li>
+<li>item
+{class=&lsquo;foo bar&rsquo;}</li>
+</ul>
+--- v2
+<h1>form 08</h1>
+<ul class="foo bar">
+<li>List 8 item</li>
+<li>item</li>
+</ul>
+
+### plain/list/form-09  {title="say \"hi\""}
+--- v1
+<h1>form 09</h1>
+<ul title="say &quot;hi&quot;">
+<li>List 9 item</li>
+<li>item</li>
+</ul>
+--- v2
+<h1>form 09</h1>
+<ul>
+<li>List 9 item</li>
+<li>item
+{title=“say &quot;hi&quot;”}</li>
+</ul>
+
+### plain/list/form-10  {data-x=true data-n=3}
+--- v1
+<h1>form 10</h1>
+<ul data-x="" data-n="">
+<li>List 10 item</li>
+<li>item</li>
+</ul>
+--- v2
+<h1>form 10</h1>
+<ul data-x="true" data-n="3">
+<li>List 10 item</li>
+<li>item</li>
+</ul>
+
+### plain/list/form-11  {data-x=[1,2]}
+--- v1
+<h1>form 11</h1>
+<ul data-x="">
+<li>List 11 item</li>
+<li>item</li>
+</ul>
+--- v2
+<h1>form 11</h1>
+<ul data-x="[1,2]">
+<li>List 11 item</li>
+<li>item</li>
+</ul>
+
+### plain/list/form-13  {width=50%}
+--- v1
+<h1>form 13</h1>
+<ul>
+<li>List 13 item</li>
+<li>item
+{width=50%}</li>
+</ul>
+--- v2
+<h1>form 13</h1>
+<ul>
+<li>List 13 item</li>
+<li>item</li>
+</ul>
+
+### plain/list/form-14  {data-url=https://example.org/a?b=c&d=e}
+--- v1
+<h1>form 14</h1>
+<ul>
+<li>List 14 item</li>
+<li>item
+{data-url=https://example.org/a?b=c&amp;d=e}</li>
+</ul>
+--- v2
+<h1>form 14</h1>
+<ul data-url="https://example.org/a?b=c&amp;d=e">
+<li>List 14 item</li>
+<li>item</li>
+</ul>
+
+### plain/paragraph/form-04  {class=foo,id=bar}
+--- v1
+<h1>form 04</h1>
+<p class="foo" id="bar">Paragraph 4.</p>
+--- v2
+<h1>form 04</h1>
+<p class="foo,id=bar">Paragraph 4.</p>
+
+### plain/paragraph/form-07  {class="foo",id="bar"}
+--- v1
+<h1>form 07</h1>
+<p class="foo" id="bar">Paragraph 7.</p>
+--- v2
+<h1>form 07</h1>
+<p class="foo">Paragraph 7.</p>
+
+### plain/paragraph/form-08  {class='foo bar'}
+--- v1
+<h1>form 08</h1>
+<p>Paragraph 8.
+{class=&lsquo;foo bar&rsquo;}</p>
+--- v2
+<h1>form 08</h1>
+<p class="foo bar">Paragraph 8.</p>
+
+### plain/paragraph/form-09  {title="say \"hi\""}
+--- v1
+<h1>form 09</h1>
+<p title="say &quot;hi&quot;">Paragraph 9.</p>
+--- v2
+<h1>form 09</h1>
+<p>Paragraph 9.
+{title=“say &quot;hi&quot;”}</p>
+
+### plain/paragraph/form-10  {data-x=true data-n=3}
+--- v1
+<h1>form 10</h1>
+<p data-x="" data-n="">Paragraph 10.</p>
+--- v2
+<h1>form 10</h1>
+<p data-x="true" data-n="3">Paragraph 10.</p>
+
+### plain/paragraph/form-11  {data-x=[1,2]}
+--- v1
+<h1>form 11</h1>
+<p data-x="">Paragraph 11.</p>
+--- v2
+<h1>form 11</h1>
+<p data-x="[1,2]">Paragraph 11.</p>
+
+### plain/paragraph/form-13  {width=50%}
+--- v1
+<h1>form 13</h1>
+<p>Paragraph 13.
+{width=50%}</p>
+--- v2
+<h1>form 13</h1>
+<p>Paragraph 13.</p>
+
+### plain/paragraph/form-14  {data-url=https://example.org/a?b=c&d=e}
+--- v1
+<h1>form 14</h1>
+<p>Paragraph 14.
+{data-url=https://example.org/a?b=c&amp;d=e}</p>
+--- v2
+<h1>form 14</h1>
+<p data-url="https://example.org/a?b=c&amp;d=e">Paragraph 14.</p>
+
+### plain/table/form-04  {class=foo,id=bar}
+--- v1
+<h1>form 04</h1>
+<table class="foo" id="bar">
+	<thead>
+			<tr>
+					<th>Table 4</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>cell</td>
+			</tr>
+	</tbody>
+</table>
+--- v2
+<h1>form 04</h1>
+<table class="foo,id=bar">
+	<thead>
+			<tr>
+					<th>Table 4</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>cell</td>
+			</tr>
+	</tbody>
+</table>
+
+### plain/table/form-05  {.a foo=bar,baz=qux}
+--- v1
+<h1>form 05</h1>
+<table baz="qux" class="a" foo="bar">
+	<thead>
+			<tr>
+					<th>Table 5</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>cell</td>
+			</tr>
+	</tbody>
+</table>
+--- v2
+<h1>form 05</h1>
+<table class="a" foo="bar,baz=qux">
+	<thead>
+			<tr>
+					<th>Table 5</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>cell</td>
+			</tr>
+	</tbody>
+</table>
+
+### plain/table/form-06  {class="foo", id="bar"}
+--- v1
+<h1>form 06</h1>
+<table class="foo" id="bar">
+	<thead>
+			<tr>
+					<th>Table 6</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>cell</td>
+			</tr>
+	</tbody>
+</table>
+--- v2
+<h1>form 06</h1>
+<table ,="," class="foo" id="bar">
+	<thead>
+			<tr>
+					<th>Table 6</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>cell</td>
+			</tr>
+	</tbody>
+</table>
+
+### plain/table/form-07  {class="foo",id="bar"}
+--- v1
+<h1>form 07</h1>
+<table class="foo" id="bar">
+	<thead>
+			<tr>
+					<th>Table 7</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>cell</td>
+			</tr>
+	</tbody>
+</table>
+--- v2
+<h1>form 07</h1>
+<table ,id="bar" class="foo">
+	<thead>
+			<tr>
+					<th>Table 7</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>cell</td>
+			</tr>
+	</tbody>
+</table>
+
+### plain/table/form-08  {class='foo bar'}
+--- v1
+<h1>form 08</h1>
+<table>
+	<thead>
+			<tr>
+					<th>Table 8</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>cell</td>
+			</tr>
+			<tr>
+					<td>{class=&lsquo;foo bar&rsquo;}</td>
+			</tr>
+	</tbody>
+</table>
+--- v2
+<h1>form 08</h1>
+<table class="foo bar">
+	<thead>
+			<tr>
+					<th>Table 8</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>cell</td>
+			</tr>
+	</tbody>
+</table>
+
+### plain/table/form-09  {title="say \"hi\""}
+--- v1
+<h1>form 09</h1>
+<table title="say &#34;hi&#34;">
+	<thead>
+			<tr>
+					<th>Table 9</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>cell</td>
+			</tr>
+	</tbody>
+</table>
+--- v2
+<h1>form 09</h1>
+<table>
+	<thead>
+			<tr>
+					<th>Table 9</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>cell</td>
+			</tr>
+			<tr>
+					<td>{title=“say &quot;hi&quot;”}</td>
+			</tr>
+	</tbody>
+</table>
+
+### plain/table/form-11  {data-x=[1,2]}
+--- v1
+ERROR: unable to cast [][2]int{[2]int{0, 0}, [2]int{1, 1}} of type [][2]int to string
+--- v2
+<h1>form 11</h1>
+<table data-x="[1,2]">
+	<thead>
+			<tr>
+					<th>Table 11</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>cell</td>
+			</tr>
+	</tbody>
+</table>
+
+### plain/table/form-13  {width=50%}
+--- v1
+<h1>form 13</h1>
+<table>
+	<thead>
+			<tr>
+					<th>Table 13</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>cell</td>
+			</tr>
+			<tr>
+					<td>{width=50%}</td>
+			</tr>
+	</tbody>
+</table>
+--- v2
+<h1>form 13</h1>
+<table width="50%">
+	<thead>
+			<tr>
+					<th>Table 13</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>cell</td>
+			</tr>
+	</tbody>
+</table>
+
+### plain/table/form-14  {data-url=https://example.org/a?b=c&d=e}
+--- v1
+<h1>form 14</h1>
+<table>
+	<thead>
+			<tr>
+					<th>Table 14</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>cell</td>
+			</tr>
+			<tr>
+					<td>{data-url=https://example.org/a?b=c&amp;d=e}</td>
+			</tr>
+	</tbody>
+</table>
+--- v2
+<h1>form 14</h1>
+<table data-url="https://example.org/a?b=c&amp;d=e">
+	<thead>
+			<tr>
+					<th>Table 14</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>cell</td>
+			</tr>
+	</tbody>
+</table>
+
+### hooks/blockquote/form-04  {class=foo,id=bar}
+--- v1
+<h1>form 04</h1>
+<pre class="attrs">class=&#34;foo&#34; (string)
+id=&#34;bar&#34; (string)
+</pre>
+<blockquote><p>Blockquote 4.</p>
+</blockquote>
+--- v2
+<h1>form 04</h1>
+<pre class="attrs">class=&#34;foo,id=bar&#34; (string)
+</pre>
+<blockquote><p>Blockquote 4.</p>
+</blockquote>
+
+### hooks/blockquote/form-05  {.a foo=bar,baz=qux}
+--- v1
+<h1>form 05</h1>
+<pre class="attrs">baz=&#34;qux&#34; (string)
+class=&#34;a&#34; (string)
+foo=&#34;bar&#34; (string)
+</pre>
+<blockquote><p>Blockquote 5.</p>
+</blockquote>
+--- v2
+<h1>form 05</h1>
+<pre class="attrs">class=&#34;a&#34; (string)
+foo=&#34;bar,baz=qux&#34; (string)
+</pre>
+<blockquote><p>Blockquote 5.</p>
+</blockquote>
+
+### hooks/blockquote/form-06  {class="foo", id="bar"}
+--- v1
+<h1>form 06</h1>
+<pre class="attrs">class=&#34;foo&#34; (string)
+id=&#34;bar&#34; (string)
+</pre>
+<blockquote><p>Blockquote 6.</p>
+</blockquote>
+--- v2
+<h1>form 06</h1>
+<pre class="attrs">,=&#34;,&#34; (string)
+class=&#34;foo&#34; (string)
+id=&#34;bar&#34; (string)
+</pre>
+<blockquote><p>Blockquote 6.</p>
+</blockquote>
+
+### hooks/blockquote/form-07  {class="foo",id="bar"}
+--- v1
+<h1>form 07</h1>
+<pre class="attrs">class=&#34;foo&#34; (string)
+id=&#34;bar&#34; (string)
+</pre>
+<blockquote><p>Blockquote 7.</p>
+</blockquote>
+--- v2
+<h1>form 07</h1>
+<pre class="attrs">,id=&#34;bar&#34; (string)
+class=&#34;foo&#34; (string)
+</pre>
+<blockquote><p>Blockquote 7.</p>
+</blockquote>
+
+### hooks/blockquote/form-08  {class='foo bar'}
+--- v1
+<h1>form 08</h1>
+<pre class="attrs"></pre>
+<blockquote><p>Blockquote 8.
+{class=&lsquo;foo bar&rsquo;}</p>
+</blockquote>
+--- v2
+<h1>form 08</h1>
+<pre class="attrs">class=&#34;foo bar&#34; (string)
+</pre>
+<blockquote><p>Blockquote 8.</p>
+</blockquote>
+
+### hooks/blockquote/form-09  {title="say \"hi\""}
+--- v1
+<h1>form 09</h1>
+<pre class="attrs">title=&#34;say \&#34;hi\&#34;&#34; (string)
+</pre>
+<blockquote><p>Blockquote 9.</p>
+</blockquote>
+--- v2
+<h1>form 09</h1>
+<pre class="attrs"></pre>
+<blockquote><p>Blockquote 9.
+{title=“say &quot;hi&quot;”}</p>
+</blockquote>
+
+### hooks/blockquote/form-10  {data-x=true data-n=3}
+--- v1
+<h1>form 10</h1>
+<pre class="attrs">data-n=3 (float64)
+data-x=true (bool)
+</pre>
+<blockquote><p>Blockquote 10.</p>
+</blockquote>
+--- v2
+<h1>form 10</h1>
+<pre class="attrs">data-n=&#34;3&#34; (string)
+data-x=&#34;true&#34; (string)
+</pre>
+<blockquote><p>Blockquote 10.</p>
+</blockquote>
+
+### hooks/blockquote/form-11  {data-x=[1,2]}
+--- v1
+<h1>form 11</h1>
+<pre class="attrs">data-x=[][2]int{[2]int{0, 0}, [2]int{1, 1}} ([][2]int)
+</pre>
+<blockquote><p>Blockquote 11.</p>
+</blockquote>
+--- v2
+<h1>form 11</h1>
+<pre class="attrs">data-x=&#34;[1,2]&#34; (string)
+</pre>
+<blockquote><p>Blockquote 11.</p>
+</blockquote>
+
+### hooks/blockquote/form-13  {width=50%}
+--- v1
+<h1>form 13</h1>
+<pre class="attrs"></pre>
+<blockquote><p>Blockquote 13.
+{width=50%}</p>
+</blockquote>
+--- v2
+<h1>form 13</h1>
+<pre class="attrs">width=&#34;50%&#34; (string)
+</pre>
+<blockquote><p>Blockquote 13.</p>
+</blockquote>
+
+### hooks/blockquote/form-14  {data-url=https://example.org/a?b=c&d=e}
+--- v1
+<h1>form 14</h1>
+<pre class="attrs"></pre>
+<blockquote><p>Blockquote 14.
+{data-url=https://example.org/a?b=c&amp;d=e}</p>
+</blockquote>
+--- v2
+<h1>form 14</h1>
+<pre class="attrs">data-url=&#34;https://example.org/a?b=c&amp;d=e&#34; (string)
+</pre>
+<blockquote><p>Blockquote 14.</p>
+</blockquote>
+
+### hooks/heading/form-04  {class=foo,id=bar}
+--- v1
+<h1>form 04</h1>
+<pre class="attrs">class=&#34;foo&#34; (string)
+id=&#34;bar&#34; (string)
+</pre>
+<h2 id="bar">Heading 4</h2>
+--- v2
+<h1>form 04</h1>
+<pre class="attrs">class=&#34;foo,id=bar&#34; (string)
+id=&#34;heading-4&#34; (string)
+</pre>
+<h2 id="heading-4">Heading 4</h2>
+
+### hooks/heading/form-05  {.a foo=bar,baz=qux}
+--- v1
+<h1>form 05</h1>
+<pre class="attrs">baz=&#34;qux&#34; (string)
+class=&#34;a&#34; (string)
+foo=&#34;bar&#34; (string)
+id=&#34;heading-5&#34; (string)
+</pre>
+<h2 id="heading-5">Heading 5</h2>
+--- v2
+<h1>form 05</h1>
+<pre class="attrs">class=&#34;a&#34; (string)
+foo=&#34;bar,baz=qux&#34; (string)
+id=&#34;heading-5&#34; (string)
+</pre>
+<h2 id="heading-5">Heading 5</h2>
+
+### hooks/heading/form-06  {class="foo", id="bar"}
+--- v1
+<h1>form 06</h1>
+<pre class="attrs">class=&#34;foo&#34; (string)
+id=&#34;bar&#34; (string)
+</pre>
+<h2 id="bar">Heading 6</h2>
+--- v2
+<h1>form 06</h1>
+<pre class="attrs">,=&#34;,&#34; (string)
+class=&#34;foo&#34; (string)
+id=&#34;bar&#34; (string)
+</pre>
+<h2 id="bar">Heading 6</h2>
+
+### hooks/heading/form-07  {class="foo",id="bar"}
+--- v1
+<h1>form 07</h1>
+<pre class="attrs">class=&#34;foo&#34; (string)
+id=&#34;bar&#34; (string)
+</pre>
+<h2 id="bar">Heading 7</h2>
+--- v2
+<h1>form 07</h1>
+<pre class="attrs">,id=&#34;bar&#34; (string)
+class=&#34;foo&#34; (string)
+id=&#34;heading-7&#34; (string)
+</pre>
+<h2 id="heading-7">Heading 7</h2>
+
+### hooks/heading/form-08  {class='foo bar'}
+--- v1
+<h1>form 08</h1>
+<pre class="attrs">id=&#34;heading-8-classfoo-bar&#34; (string)
+</pre>
+<h2 id="heading-8-classfoo-bar">Heading 8 {class=&lsquo;foo bar&rsquo;}</h2>
+--- v2
+<h1>form 08</h1>
+<pre class="attrs">class=&#34;foo bar&#34; (string)
+id=&#34;heading-8&#34; (string)
+</pre>
+<h2 id="heading-8">Heading 8</h2>
+
+### hooks/heading/form-09  {title="say \"hi\""}
+--- v1
+<h1>form 09</h1>
+<pre class="attrs">id=&#34;heading-9&#34; (string)
+title=&#34;say \&#34;hi\&#34;&#34; (string)
+</pre>
+<h2 id="heading-9">Heading 9</h2>
+--- v2
+<h1>form 09</h1>
+<pre class="attrs">id=&#34;heading-9-titlesay-hi&#34; (string)
+</pre>
+<h2 id="heading-9-titlesay-hi">Heading 9 {title=“say &quot;hi&quot;”}</h2>
+
+### hooks/heading/form-10  {data-x=true data-n=3}
+--- v1
+<h1>form 10</h1>
+<pre class="attrs">data-n=3 (float64)
+data-x=true (bool)
+id=&#34;heading-10&#34; (string)
+</pre>
+<h2 id="heading-10">Heading 10</h2>
+--- v2
+<h1>form 10</h1>
+<pre class="attrs">data-n=&#34;3&#34; (string)
+data-x=&#34;true&#34; (string)
+id=&#34;heading-10&#34; (string)
+</pre>
+<h2 id="heading-10">Heading 10</h2>
+
+### hooks/heading/form-11  {data-x=[1,2]}
+--- v1
+<h1>form 11</h1>
+<pre class="attrs">data-x=[][2]int{[2]int{0, 0}, [2]int{1, 1}} ([][2]int)
+id=&#34;heading-11&#34; (string)
+</pre>
+<h2 id="heading-11">Heading 11</h2>
+--- v2
+<h1>form 11</h1>
+<pre class="attrs">data-x=&#34;[1,2]&#34; (string)
+id=&#34;heading-11&#34; (string)
+</pre>
+<h2 id="heading-11">Heading 11</h2>
+
+### hooks/heading/form-13  {width=50%}
+--- v1
+<h1>form 13</h1>
+<pre class="attrs">id=&#34;heading-13-width50&#34; (string)
+</pre>
+<h2 id="heading-13-width50">Heading 13 {width=50%}</h2>
+--- v2
+<h1>form 13</h1>
+<pre class="attrs">id=&#34;heading-13&#34; (string)
+width=&#34;50%&#34; (string)
+</pre>
+<h2 id="heading-13">Heading 13</h2>
+
+### hooks/heading/form-14  {data-url=https://example.org/a?b=c&d=e}
+--- v1
+<h1>form 14</h1>
+<pre class="attrs">id=&#34;heading-14-data-urlhttpsexampleorgabcde&#34; (string)
+</pre>
+<h2 id="heading-14-data-urlhttpsexampleorgabcde">Heading 14 {data-url=https://example.org/a?b=c&amp;d=e}</h2>
+--- v2
+<h1>form 14</h1>
+<pre class="attrs">data-url=&#34;https://example.org/a?b=c&amp;d=e&#34; (string)
+id=&#34;heading-14&#34; (string)
+</pre>
+<h2 id="heading-14">Heading 14</h2>
+
+### hooks/hr/form-04  {class=foo,id=bar}
+--- v1
+<h1>form 04</h1>
+<p>Rule 4:</p>
+<hr class="foo" id="bar">
+--- v2
+<h1>form 04</h1>
+<p>Rule 4:</p>
+<hr class="foo,id=bar">
+
+### hooks/hr/form-07  {class="foo",id="bar"}
+--- v1
+<h1>form 07</h1>
+<p>Rule 7:</p>
+<hr class="foo" id="bar">
+--- v2
+<h1>form 07</h1>
+<p>Rule 7:</p>
+<hr class="foo">
+
+### hooks/hr/form-08  {class='foo bar'}
+--- v1
+<h1>form 08</h1>
+<p>Rule 8:</p>
+<hr>
+<p>{class=&lsquo;foo bar&rsquo;}</p>
+--- v2
+<h1>form 08</h1>
+<p>Rule 8:</p>
+<hr class="foo bar">
+
+### hooks/hr/form-09  {title="say \"hi\""}
+--- v1
+<h1>form 09</h1>
+<p>Rule 9:</p>
+<hr title="say &quot;hi&quot;">
+--- v2
+<h1>form 09</h1>
+<p>Rule 9:</p>
+<hr>
+<p>{title=“say &quot;hi&quot;”}</p>
+
+### hooks/hr/form-10  {data-x=true data-n=3}
+--- v1
+<h1>form 10</h1>
+<p>Rule 10:</p>
+<hr data-x="" data-n="">
+--- v2
+<h1>form 10</h1>
+<p>Rule 10:</p>
+<hr data-x="true" data-n="3">
+
+### hooks/hr/form-11  {data-x=[1,2]}
+--- v1
+<h1>form 11</h1>
+<p>Rule 11:</p>
+<hr data-x="">
+--- v2
+<h1>form 11</h1>
+<p>Rule 11:</p>
+<hr data-x="[1,2]">
+
+### hooks/hr/form-13  {width=50%}
+--- v1
+<h1>form 13</h1>
+<p>Rule 13:</p>
+<hr>
+<p>{width=50%}</p>
+--- v2
+<h1>form 13</h1>
+<p>Rule 13:</p>
+<hr width="50%">
+
+### hooks/hr/form-14  {data-url=https://example.org/a?b=c&d=e}
+--- v1
+<h1>form 14</h1>
+<p>Rule 14:</p>
+<hr>
+<p>{data-url=https://example.org/a?b=c&amp;d=e}</p>
+--- v2
+<h1>form 14</h1>
+<p>Rule 14:</p>
+<hr data-url="https://example.org/a?b=c&amp;d=e">
+
+### hooks/image/form-04  {class=foo,id=bar}
+--- v1
+<h1>form 04</h1>
+<pre class="attrs">class=&#34;foo&#34; (string)
+id=&#34;bar&#34; (string)
+</pre>
+<img src="a.jpg" alt="Image 4">
+--- v2
+<h1>form 04</h1>
+<pre class="attrs">class=&#34;foo,id=bar&#34; (string)
+</pre>
+<img src="a.jpg" alt="Image 4">
+
+### hooks/image/form-05  {.a foo=bar,baz=qux}
+--- v1
+<h1>form 05</h1>
+<pre class="attrs">baz=&#34;qux&#34; (string)
+class=&#34;a&#34; (string)
+foo=&#34;bar&#34; (string)
+</pre>
+<img src="a.jpg" alt="Image 5">
+--- v2
+<h1>form 05</h1>
+<pre class="attrs">class=&#34;a&#34; (string)
+foo=&#34;bar,baz=qux&#34; (string)
+</pre>
+<img src="a.jpg" alt="Image 5">
+
+### hooks/image/form-06  {class="foo", id="bar"}
+--- v1
+<h1>form 06</h1>
+<pre class="attrs">class=&#34;foo&#34; (string)
+id=&#34;bar&#34; (string)
+</pre>
+<img src="a.jpg" alt="Image 6">
+--- v2
+<h1>form 06</h1>
+<pre class="attrs">,=&#34;,&#34; (string)
+class=&#34;foo&#34; (string)
+id=&#34;bar&#34; (string)
+</pre>
+<img src="a.jpg" alt="Image 6">
+
+### hooks/image/form-07  {class="foo",id="bar"}
+--- v1
+<h1>form 07</h1>
+<pre class="attrs">class=&#34;foo&#34; (string)
+id=&#34;bar&#34; (string)
+</pre>
+<img src="a.jpg" alt="Image 7">
+--- v2
+<h1>form 07</h1>
+<pre class="attrs">,id=&#34;bar&#34; (string)
+class=&#34;foo&#34; (string)
+</pre>
+<img src="a.jpg" alt="Image 7">
+
+### hooks/image/form-08  {class='foo bar'}
+--- v1
+<h1>form 08</h1>
+<p><pre class="attrs"></pre>
+<img src="a.jpg" alt="Image 8">
+{class=&lsquo;foo bar&rsquo;}</p>
+--- v2
+<h1>form 08</h1>
+<pre class="attrs">class=&#34;foo bar&#34; (string)
+</pre>
+<img src="a.jpg" alt="Image 8">
+
+### hooks/image/form-09  {title="say \"hi\""}
+--- v1
+<h1>form 09</h1>
+<pre class="attrs">title=&#34;say \&#34;hi\&#34;&#34; (string)
+</pre>
+<img src="a.jpg" alt="Image 9">
+--- v2
+<h1>form 09</h1>
+<p><pre class="attrs"></pre>
+<img src="a.jpg" alt="Image 9">
+{title=“say &quot;hi&quot;”}</p>
+
+### hooks/image/form-10  {data-x=true data-n=3}
+--- v1
+<h1>form 10</h1>
+<pre class="attrs">data-n=3 (float64)
+data-x=true (bool)
+</pre>
+<img src="a.jpg" alt="Image 10">
+--- v2
+<h1>form 10</h1>
+<pre class="attrs">data-n=&#34;3&#34; (string)
+data-x=&#34;true&#34; (string)
+</pre>
+<img src="a.jpg" alt="Image 10">
+
+### hooks/image/form-11  {data-x=[1,2]}
+--- v1
+<h1>form 11</h1>
+<pre class="attrs">data-x=[][2]int{[2]int{0, 0}, [2]int{1, 1}} ([][2]int)
+</pre>
+<img src="a.jpg" alt="Image 11">
+--- v2
+<h1>form 11</h1>
+<pre class="attrs">data-x=&#34;[1,2]&#34; (string)
+</pre>
+<img src="a.jpg" alt="Image 11">
+
+### hooks/image/form-13  {width=50%}
+--- v1
+<h1>form 13</h1>
+<p><pre class="attrs"></pre>
+<img src="a.jpg" alt="Image 13">
+{width=50%}</p>
+--- v2
+<h1>form 13</h1>
+<pre class="attrs">width=&#34;50%&#34; (string)
+</pre>
+<img src="a.jpg" alt="Image 13">
+
+### hooks/image/form-14  {data-url=https://example.org/a?b=c&d=e}
+--- v1
+<h1>form 14</h1>
+<p><pre class="attrs"></pre>
+<img src="a.jpg" alt="Image 14">
+{data-url=https://example.org/a?b=c&amp;d=e}</p>
+--- v2
+<h1>form 14</h1>
+<pre class="attrs">data-url=&#34;https://example.org/a?b=c&amp;d=e&#34; (string)
+</pre>
+<img src="a.jpg" alt="Image 14">
+
+### hooks/list/form-04  {class=foo,id=bar}
+--- v1
+<h1>form 04</h1>
+<ul class="foo" id="bar">
+<li>List 4 item</li>
+<li>item</li>
+</ul>
+--- v2
+<h1>form 04</h1>
+<ul class="foo,id=bar">
+<li>List 4 item</li>
+<li>item</li>
+</ul>
+
+### hooks/list/form-07  {class="foo",id="bar"}
+--- v1
+<h1>form 07</h1>
+<ul class="foo" id="bar">
+<li>List 7 item</li>
+<li>item</li>
+</ul>
+--- v2
+<h1>form 07</h1>
+<ul class="foo">
+<li>List 7 item</li>
+<li>item</li>
+</ul>
+
+### hooks/list/form-08  {class='foo bar'}
+--- v1
+<h1>form 08</h1>
+<ul>
+<li>List 8 item</li>
+<li>item
+{class=&lsquo;foo bar&rsquo;}</li>
+</ul>
+--- v2
+<h1>form 08</h1>
+<ul class="foo bar">
+<li>List 8 item</li>
+<li>item</li>
+</ul>
+
+### hooks/list/form-09  {title="say \"hi\""}
+--- v1
+<h1>form 09</h1>
+<ul title="say &quot;hi&quot;">
+<li>List 9 item</li>
+<li>item</li>
+</ul>
+--- v2
+<h1>form 09</h1>
+<ul>
+<li>List 9 item</li>
+<li>item
+{title=“say &quot;hi&quot;”}</li>
+</ul>
+
+### hooks/list/form-10  {data-x=true data-n=3}
+--- v1
+<h1>form 10</h1>
+<ul data-x="" data-n="">
+<li>List 10 item</li>
+<li>item</li>
+</ul>
+--- v2
+<h1>form 10</h1>
+<ul data-x="true" data-n="3">
+<li>List 10 item</li>
+<li>item</li>
+</ul>
+
+### hooks/list/form-11  {data-x=[1,2]}
+--- v1
+<h1>form 11</h1>
+<ul data-x="">
+<li>List 11 item</li>
+<li>item</li>
+</ul>
+--- v2
+<h1>form 11</h1>
+<ul data-x="[1,2]">
+<li>List 11 item</li>
+<li>item</li>
+</ul>
+
+### hooks/list/form-13  {width=50%}
+--- v1
+<h1>form 13</h1>
+<ul>
+<li>List 13 item</li>
+<li>item
+{width=50%}</li>
+</ul>
+--- v2
+<h1>form 13</h1>
+<ul>
+<li>List 13 item</li>
+<li>item</li>
+</ul>
+
+### hooks/list/form-14  {data-url=https://example.org/a?b=c&d=e}
+--- v1
+<h1>form 14</h1>
+<ul>
+<li>List 14 item</li>
+<li>item
+{data-url=https://example.org/a?b=c&amp;d=e}</li>
+</ul>
+--- v2
+<h1>form 14</h1>
+<ul data-url="https://example.org/a?b=c&amp;d=e">
+<li>List 14 item</li>
+<li>item</li>
+</ul>
+
+### hooks/paragraph/form-04  {class=foo,id=bar}
+--- v1
+<h1>form 04</h1>
+<p class="foo" id="bar">Paragraph 4.</p>
+--- v2
+<h1>form 04</h1>
+<p class="foo,id=bar">Paragraph 4.</p>
+
+### hooks/paragraph/form-07  {class="foo",id="bar"}
+--- v1
+<h1>form 07</h1>
+<p class="foo" id="bar">Paragraph 7.</p>
+--- v2
+<h1>form 07</h1>
+<p class="foo">Paragraph 7.</p>
+
+### hooks/paragraph/form-08  {class='foo bar'}
+--- v1
+<h1>form 08</h1>
+<p>Paragraph 8.
+{class=&lsquo;foo bar&rsquo;}</p>
+--- v2
+<h1>form 08</h1>
+<p class="foo bar">Paragraph 8.</p>
+
+### hooks/paragraph/form-09  {title="say \"hi\""}
+--- v1
+<h1>form 09</h1>
+<p title="say &quot;hi&quot;">Paragraph 9.</p>
+--- v2
+<h1>form 09</h1>
+<p>Paragraph 9.
+{title=“say &quot;hi&quot;”}</p>
+
+### hooks/paragraph/form-10  {data-x=true data-n=3}
+--- v1
+<h1>form 10</h1>
+<p data-x="" data-n="">Paragraph 10.</p>
+--- v2
+<h1>form 10</h1>
+<p data-x="true" data-n="3">Paragraph 10.</p>
+
+### hooks/paragraph/form-11  {data-x=[1,2]}
+--- v1
+<h1>form 11</h1>
+<p data-x="">Paragraph 11.</p>
+--- v2
+<h1>form 11</h1>
+<p data-x="[1,2]">Paragraph 11.</p>
+
+### hooks/paragraph/form-13  {width=50%}
+--- v1
+<h1>form 13</h1>
+<p>Paragraph 13.
+{width=50%}</p>
+--- v2
+<h1>form 13</h1>
+<p>Paragraph 13.</p>
+
+### hooks/paragraph/form-14  {data-url=https://example.org/a?b=c&d=e}
+--- v1
+<h1>form 14</h1>
+<p>Paragraph 14.
+{data-url=https://example.org/a?b=c&amp;d=e}</p>
+--- v2
+<h1>form 14</h1>
+<p data-url="https://example.org/a?b=c&amp;d=e">Paragraph 14.</p>
+
+### hooks/table/form-04  {class=foo,id=bar}
+--- v1
+<h1>form 04</h1>
+<pre class="attrs">class=&#34;foo&#34; (string)
+id=&#34;bar&#34; (string)
+</pre>
+<table><tr><th>Table 4</th></tr></table>
+--- v2
+<h1>form 04</h1>
+<pre class="attrs">class=&#34;foo,id=bar&#34; (string)
+</pre>
+<table><tr><th>Table 4</th></tr></table>
+
+### hooks/table/form-05  {.a foo=bar,baz=qux}
+--- v1
+<h1>form 05</h1>
+<pre class="attrs">baz=&#34;qux&#34; (string)
+class=&#34;a&#34; (string)
+foo=&#34;bar&#34; (string)
+</pre>
+<table><tr><th>Table 5</th></tr></table>
+--- v2
+<h1>form 05</h1>
+<pre class="attrs">class=&#34;a&#34; (string)
+foo=&#34;bar,baz=qux&#34; (string)
+</pre>
+<table><tr><th>Table 5</th></tr></table>
+
+### hooks/table/form-06  {class="foo", id="bar"}
+--- v1
+<h1>form 06</h1>
+<pre class="attrs">class=&#34;foo&#34; (string)
+id=&#34;bar&#34; (string)
+</pre>
+<table><tr><th>Table 6</th></tr></table>
+--- v2
+<h1>form 06</h1>
+<pre class="attrs">,=&#34;,&#34; (string)
+class=&#34;foo&#34; (string)
+id=&#34;bar&#34; (string)
+</pre>
+<table><tr><th>Table 6</th></tr></table>
+
+### hooks/table/form-07  {class="foo",id="bar"}
+--- v1
+<h1>form 07</h1>
+<pre class="attrs">class=&#34;foo&#34; (string)
+id=&#34;bar&#34; (string)
+</pre>
+<table><tr><th>Table 7</th></tr></table>
+--- v2
+<h1>form 07</h1>
+<pre class="attrs">,id=&#34;bar&#34; (string)
+class=&#34;foo&#34; (string)
+</pre>
+<table><tr><th>Table 7</th></tr></table>
+
+### hooks/table/form-08  {class='foo bar'}
+--- v1
+<h1>form 08</h1>
+<pre class="attrs"></pre>
+<table><tr><th>Table 8</th></tr></table>
+--- v2
+<h1>form 08</h1>
+<pre class="attrs">class=&#34;foo bar&#34; (string)
+</pre>
+<table><tr><th>Table 8</th></tr></table>
+
+### hooks/table/form-09  {title="say \"hi\""}
+--- v1
+<h1>form 09</h1>
+<pre class="attrs">title=&#34;say \&#34;hi\&#34;&#34; (string)
+</pre>
+<table><tr><th>Table 9</th></tr></table>
+--- v2
+<h1>form 09</h1>
+<pre class="attrs"></pre>
+<table><tr><th>Table 9</th></tr></table>
+
+### hooks/table/form-10  {data-x=true data-n=3}
+--- v1
+<h1>form 10</h1>
+<pre class="attrs">data-n=3 (float64)
+data-x=true (bool)
+</pre>
+<table><tr><th>Table 10</th></tr></table>
+--- v2
+<h1>form 10</h1>
+<pre class="attrs">data-n=&#34;3&#34; (string)
+data-x=&#34;true&#34; (string)
+</pre>
+<table><tr><th>Table 10</th></tr></table>
+
+### hooks/table/form-11  {data-x=[1,2]}
+--- v1
+<h1>form 11</h1>
+<pre class="attrs">data-x=[][2]int{[2]int{0, 0}, [2]int{1, 1}} ([][2]int)
+</pre>
+<table><tr><th>Table 11</th></tr></table>
+--- v2
+<h1>form 11</h1>
+<pre class="attrs">data-x=&#34;[1,2]&#34; (string)
+</pre>
+<table><tr><th>Table 11</th></tr></table>
+
+### hooks/table/form-13  {width=50%}
+--- v1
+<h1>form 13</h1>
+<pre class="attrs"></pre>
+<table><tr><th>Table 13</th></tr></table>
+--- v2
+<h1>form 13</h1>
+<pre class="attrs">width=&#34;50%&#34; (string)
+</pre>
+<table><tr><th>Table 13</th></tr></table>
+
+### hooks/table/form-14  {data-url=https://example.org/a?b=c&d=e}
+--- v1
+<h1>form 14</h1>
+<pre class="attrs"></pre>
+<table><tr><th>Table 14</th></tr></table>
+--- v2
+<h1>form 14</h1>
+<pre class="attrs">data-url=&#34;https://example.org/a?b=c&amp;d=e&#34; (string)
+</pre>
+<table><tr><th>Table 14</th></tr></table>
+

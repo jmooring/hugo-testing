@@ -1,0 +1,5 @@
+<pre class="attrs">{{ range $k, $v := .Attributes }}{{ $k }}={{ printf "%#v" $v }} ({{ printf "%T" $v }})
+{{ end }}</pre>
+<pre class="options">{{ range $k, $v := .Options }}{{ $k }}={{ printf "%#v" $v }} ({{ printf "%T" $v }})
+{{ end }}</pre>
+{{ (transform.HighlightCodeBlock .).Wrapped }}

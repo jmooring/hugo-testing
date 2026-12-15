@@ -1,0 +1,3 @@
+<pre class="attrs">{{ range $k, $v := .Attributes }}{{ $k }}={{ printf "%#v" $v }} ({{ printf "%T" $v }})
+{{ end }}</pre>
+<table>{{ range .THead }}<tr>{{ range . }}<th>{{ .Text }}</th>{{ end }}</tr>{{ end }}</table>
