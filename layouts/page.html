@@ -1,4 +1,13 @@
 {{ define "main" }}
 <h1>{{ .Title }}</h1>
 {{ .Content }}
+<p>Path of the current page: <code>{{ .Path }}</code></p>
+<table>
+  <thead><tr><th>Target path</th><th>Param</th><th>Value</th></tr></thead>
+  <tbody>
+    <tr><td><code>/s1/s2/s3/s4/**</code></td><td>absolute</td><td>{{ or .Params.absolute "not matched" }}</td></tr>
+    <tr><td><code>s4/**</code></td><td>relative</td><td>{{ or .Params.relative "not matched" }}</td></tr>
+    <tr><td><code>s1/s2/s3/s4/**</code></td><td>no_leading_slash</td><td>{{ or .Params.no_leading_slash "not matched" }}</td></tr>
+  </tbody>
+</table>
 {{ end }}
