@@ -40,7 +40,7 @@ if (input && output) {
   const run = async () => {
     const query = input.value.trim();
     const current = ++seq;
-    if (query.length < MIN_QUERY_LENGTH) {
+    if ([...query].length < MIN_QUERY_LENGTH) {
       render('', 0, []);
       return;
     }
