@@ -23,7 +23,4 @@ title   = 'Hugo Forum Topic #58308'
   weight  = 40
 
 [search]
-  enable    = true
-  fragments = true
-  [[search.includes]]
-    kind = 'page'
+  enable = true

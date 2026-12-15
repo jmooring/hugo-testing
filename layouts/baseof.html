@@ -11,7 +11,7 @@
 		<header>
 			<div class="site-title"><a href="{{ site.Home.RelPermalink }}">{{ site.Title }}</a></div>
 			{{ partial "menu.html" . }}
-			{{ partialCached "search.html" . }}
+			{{ partial "search.html" . }}
 		</header>
 		<main>
 			{{ block "main" . }}{{ end }}
