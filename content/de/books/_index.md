@@ -1,0 +1,4 @@
+---
+title: Bücher
+slug: bücher
+---

@@ -1,0 +1,3 @@
+{{ with .File }}
+	{{ printf "<!-- %s -->" (strings.TrimPrefix hugo.WorkingDir .Filename) | safeHTML }}
+{{ end }}
