@@ -1,0 +1,5 @@
+{{- range $p := site.Pages }}
+  {{- range .Aliases }}
+    {{- printf "%s %s 301\n" . $p.RelPermalink }}
+  {{- end }}
+{{- end }}
