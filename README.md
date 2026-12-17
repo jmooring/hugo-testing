@@ -25,3 +25,5 @@ Actual:
 ```text
 /s1/old-location /foo/s1/p1/ 301
 ```
+
+Note that Hugo's own alias files are correct. With `disableAliases = false`, Hugo writes the alias file to `public/s1/old-location/index.html`, which is served at `/foo/s1/old-location/`.
