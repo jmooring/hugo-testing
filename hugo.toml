@@ -1,3 +1,31 @@
 baseURL = 'https://example.org/'
 locale = 'en-US'
 title = 'Hugo GitHub Issue #15791'
+
+defaultContentLanguage = 'en'
+defaultContentLanguageInSubdir = true
+
+[languages.en]
+direction = 'ltr'
+label = 'English'
+locale = 'en-US'
+weight = 1
+
+[languages.de]
+locale = 'de-DE'
+direction = 'ltr'
+label = 'Deutsch'
+weight = 2
+
+[[module.mounts]]
+  source = 'source/english'
+  target = 'content'
+  [module.mounts.sites]
+    [module.mounts.sites.matrix]
+      languages = 'en'
+[[module.mounts]]
+  source = 'source/german'
+  target = 'content'
+  [module.mounts.sites]
+    [module.mounts.sites.matrix]
+      languages = 'de'
