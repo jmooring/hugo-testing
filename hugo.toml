@@ -1,3 +1,19 @@
 baseURL = 'https://example.org/'
 locale = 'en-US'
 title = 'Hugo GitHub Issue #15800'
+
+disableKinds = ['home','rss','section','sitemap','taxonomy','term']
+defaultContentLanguage = 'en'
+defaultContentLanguageInSubdir = true
+
+[languages.en]
+weight = 1
+
+[languages.de]
+weight = 2
+
+[[permalinks]]
+  pattern = '/artikel/:slug/'
+  [permalinks.target]
+    path = '/articles/**'
+    lang = 'de'
