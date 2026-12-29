@@ -2,7 +2,7 @@
 {{ with .Params.details }}
 	<p>Details: <a href="{{ . }}">{{ . }}</a></p>
 {{ end }}
-{{ with .Params.description }}
+{{ with .Description }}
 	<p>Description: {{ . }}</p>
 {{ end }}
 {{ with or .Params.url .Params.details }}
