@@ -6,4 +6,8 @@ details = 'https://discourse.gohugo.io/t/58308'
 description = "Problem using native search"
 +++
 
-Search for "Colorado"...
+Search for "destroy" --> multiple results
+
+Search for "petrichor" --> excluded via Markdown attribute
+
+Search for "somnambulism" --> excluded via project configuration

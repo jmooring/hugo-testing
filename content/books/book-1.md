@@ -1,11 +1,12 @@
 +++
 title = 'Book 1'
-date = 2026-12-09T17:06:21-08:00
+date = 2026-12-28T11:32:56-08:00
 draft = false
-tags = ["John Muir"]
+[params]
+  tags = ["John Burroughs"]
 +++
-In the icy fountains of the Mount Lyell and Ritter groups of peaks, to the south of Dana, three of the most important of the Sierra rivers—the Tuolumne, Merced, and San Joaquin—take their rise, their highest tributaries being within a few miles of one another as they rush forth on their adventurous courses from beneath snow banks and glaciers.
+I recall that Huxley said that there was a third reality in this universe besides matter and energy, and this third reality was consciousness. But neither the "_x_-entity" of Professor Ganong nor the "consciousness" of Huxley can be said to be of the same cosmic rank as matter and energy, because they do not pervade the universe as matter and energy do. These forces abound throughout all space and endure throughout all time, but life and consciousness are flitting and uncertain phenomena of matter. A prick of a pin, or a blow from a hammer, may destroy both. Unless we consider them as potential in all matter (and who shall say that they are not?) may we look upon them as of cosmic rank?
 
-Of the small shrinking glaciers of the Sierra, remnants of the majestic system that sculptured the range, I have seen sixty-five. About twenty-five of them are in the park, and eight are in sight from Mount Dana.
+It is often urged that it is not the eye that sees, or the brain that thinks, but something in them. But it is something in them that never went into them; it arose in them. It is the living eye and the living brain that do the seeing and the thinking. When the life activity ceases, these organs cease to see and to think. Their activity is kept up by certain physiological processes in the organs of the body, and to ask what keeps up these is like the puppy trying to overtake its own tail, or to run a race with its own shadow.
 
-The glacier lakes are sprinkled over all the alpine and subalpine regions, gleaming like eyes beneath heavy rock brows, tree-fringed or bare, embosomed in the woods, or lying in open basins with green and purple meadows around them; but the greater number are in the cool shadowy hollows of the summit mountains not far from the glaciers, the highest lying at an elevation of from eleven to nearly twelve thousand feet above the sea. The whole number in the Sierra, not counting the smallest, can hardly be less than fifteen hundred, of which about two hundred and fifty are in the park. From one standpoint, on Red Mountain, I counted forty-two, most of them within a radius of ten miles. The glacier meadows, which are spread over the filled-up basins of vanished lakes and form one of the most charming features of the scenery, are still more numerous than the lakes.
+The brain is not merely the organ of the mind in an external and mechanical sense; it is the mind. When we come to living things, all such analogies fail us. Life is not a thing; thought is not a thing; but rather the effect of a certain activity in matter, which mind alone can recognize. When we try to explain or account for that which we are, it is as if a man were trying to lift himself.

@@ -2,6 +2,10 @@ baseURL = 'https://example.org/'
 locale  = 'en-US'
 title   = 'Hugo Forum Topic #58308'
 
+[markup.goldmark.parser.attribute]
+  block = true
+  title = true
+
 [[menus.main]]
   name    = 'Home'
   pageRef = '/'
@@ -24,3 +28,7 @@ title   = 'Hugo Forum Topic #58308'
 
 [search]
   enable = true
+  [[search.includes]]
+    kind = 'page'
+  [[search.excludes]]
+    path = '/misc/exclude-via-search-config'

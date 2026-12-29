@@ -1,11 +1,12 @@
 +++
 title = 'Film 1'
-date = 2026-12-09T17:06:35-08:00
+date = 2026-12-28T11:33:02-08:00
 draft = false
-tags = ["Enos Mills"]
+[params]
+  tags = ["Enos Mills"]
 +++
-This patriarch had stood three hundred feet high, was sound to the core, and had lived through two thousand one hundred and seventy-one years. Its existence began in the year 271 B.C. After more than five centuries of life, in A.D. 245 it was in the pathway of a forest fire from which it received a bad burn on the lower trunk. It was one hundred and five years before this burn was fully covered with tissue and bark.
+A slide once took me with it. I was near the bottom of one snowy arm of a V gulch, waiting to watch Gravity, the world-leveler, take his next fragment of filling to the lowlands. Separating these arms was a low, tongue-like rock-ledge. A gigantic snow-cornice and a great snow-field filled, with full-heaped and rounded measure, the uppermost parts of the other arm.
 
-Following this fire came the peaceful procession of twelve centuries. Eleven hundred and ninety-six times the golden poppies came to glorify the green hills of spring, while the songs of mating birds filled woods and meadows. More than a thousand times the aspens ripened and scattered their golden leaves, while this serene evergreen grew and towered more and more noble through the centuries.
+Deep rumblings through the earth, echoings from crags and cañons through the communicative air, suddenly heralded the triumphant starting of an enormous slide. About three hundred feet up the heights, a broken end-on embankment of rocks and snow, it came coasting, dusting into view, plunging towards me. As a rock-ledge separated the two ravines above the junction, I felt secure, and I did not realize until too late that I was to coast down on the slide. Head-on, it rumbled heavily toward me with its mixed and crumbling front, making a most impressive riot of moving matter. Again and again the snowy monster smashed its shoulder into the impregnable farther wall. At last, one hundred feet high and twice as wide, came its impinging, crumbling front. At times the bottom caught and rolled under, leaving the overhanging front to cave and tumble forward with snowy splashes.
 
-Elsewhere the forests were dim with smoke, and on the Sierra during these centuries the heroic "big trees" received many a scar from fire. But not until 1441 did fire again try this veteran. Soon after this burn was healed there came a third fire. This was less injurious than the preceding ones, for the wound that it inflicted healed in half a century.
+This crumbling front was not all snow; occasionally an iceberg or a cargo of stones fell forward. With snow flying from it as from a gale-swept, snow-piled summit, this monster of half a million tons roared and thundered by in a sound-burst and reverberation of incomparable depth and resonance, to plunge into a deeper, steeper rock-walled gorge. It probably was moving thirty-five or forty miles an hour and was gaining in velocity every second.
