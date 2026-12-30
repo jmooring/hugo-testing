@@ -1,0 +1,3 @@
+{{ range site.RegularPages.ByTitle }}
+{{ .Title }}|Date: {{ .Date.Format "2006-01-02" }}|PublishDate: {{ .PublishDate.Format "2006-01-02" }}|{{ with index .Params "my.publishdate" }}my.publishDate type: {{ printf "%T" . }}|{{ end }}
+{{ end }}
