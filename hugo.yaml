@@ -1,0 +1,9 @@
+capitalizeListTitles: false
+disableKinds:
+  - section
+  - rss
+  - sitemap
+taxonomies:
+  department: departments
+  departments/collection: departments/collections
+  departments/collections/brand: departments/collections/brands

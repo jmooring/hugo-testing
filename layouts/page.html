@@ -1,4 +1,5 @@
-{{ define "main" }}
-<h1>{{ .Title }}</h1>
-{{ .Content }}
+{{ range $taxonomy := slice "departments" "departments/collections" "departments/collections/brands" }}
+	{{ range $.GetTerms . }}
+		Taxonomy: {{ $taxonomy }}| Path: {{ .Path }}| Title: {{ .Title }}| RelPermalink: {{ .RelPermalink }}
+	{{ end }}
 {{ end }}
